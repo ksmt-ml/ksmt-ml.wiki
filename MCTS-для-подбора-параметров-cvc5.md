@@ -39,7 +39,7 @@ improvement = (RandomCost − MCTSCost) / RandomCost
 
 ![MCTS против Random: improvement и holdout speedup](https://private-user-images.githubusercontent.com/16594125/758071370-d3455773-f6c2-4a57-9d9b-d49f30a35c34.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTgxNTkyNTUsIm5iZiI6MTc5ODE1ODk1NSwicGF0aCI6Ii8xNjU5NDEyNS83NTgwNzEzNzAtZDM0NTU3NzMtZjZjMi00YTU3LTlkOWItZDQ5ZjMwYTM1YzM0LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMjUlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjI1VDAwMzU1NVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTU5OGE3ZTQwZTFiNWE0MWY2YTExZDk3NjFkYjZiMzYxYWZlNDhkMjRhYTNlMTVjYTIyNGI0ZmE0NTMxMmU5Y2EmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.FKtcKPDOniKqQY9OlGm0_lWAX9sJYF09RcfpMlMdEAo)
 
-Верхняя панель показывает improvement MCTS против Random на каждом seed. Пунктирная линия — порог H1: **median improvement не ниже +5%**. Нижняя панель показывает holdout speedup против default baseline; линия `1,0×` — отсутствие ускорения. [Интерактивная версия графика](mcts-improvement.html).
+Верхняя панель показывает improvement MCTS против Random на каждом seed. Пунктирная линия — порог H1: **median improvement не ниже +5%**. Нижняя панель показывает holdout speedup против default baseline; линия `1,0×` — отсутствие ускорения. 
 
 | Seed | Random final cost | MCTS final cost | Improvement vs Random | MCTS holdout speedup |
 |---|---:|---:|---:|---:|
